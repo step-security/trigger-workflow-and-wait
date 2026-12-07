@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "convictional/trigger-workflow-and-wait",
+    "synced_tag": "v1.6.5",
+    "synced_commit": "f69fa9eedd3c62a599220f4d5745230e237904be",
+    "archived": true
+  }
+}
